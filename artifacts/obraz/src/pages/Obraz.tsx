@@ -142,31 +142,79 @@ function TopNav({ step, total = 6 }: { step: number; total?: number }) {
   );
 }
 
+function ObrazLogo({ color = "#FCFCFC", size = 48 }: { color?: string; size?: number }) {
+  return (
+    <span
+      style={{
+        fontFamily: "'Cormorant Garant', Georgia, serif",
+        fontSize: size,
+        fontWeight: 300,
+        letterSpacing: "0.05em",
+        color,
+        lineHeight: 1,
+        display: "inline-block",
+      }}
+    >
+      obraz
+    </span>
+  );
+}
+
 function WelcomeScreen({ onStart }: { onStart: () => void }) {
   return (
-    <motion.div 
-      className="flex flex-col items-center justify-center flex-1 px-8 relative"
-      initial={ANIMATION.pageInitial} animate={ANIMATION.pageAnimate} exit={ANIMATION.pageExit} transition={ANIMATION.transition}
+    <motion.div
+      className="flex flex-col flex-1 relative overflow-hidden"
+      style={{ background: "radial-gradient(ellipse at 55% 28%, #7A4535 0%, #4E1D10 38%, #2B1A14 65%, #160A06 100%)" }}
+      initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} transition={{ duration: 0.8 }}
     >
-      <div className="absolute top-8 left-8 text-[14px] font-semibold tracking-[0.2em] text-[#4E1D10]">OBRAZ</div>
-      
-      <div className="w-full mb-12">
-        <h1 className="text-[24px] md:text-[28px] font-semibold text-[#4E1D10] tracking-[0.04em] leading-tight mb-6">
-          Your wardrobe,<br />understood.
-        </h1>
-        <div className="h-[1px] w-full bg-[#E2DAD8] mb-6" />
-        <p className="text-[13px] font-normal text-[#A79892] leading-[1.6]">
-          A six-part discovery to build your fashion intelligence.
-        </p>
+      {/* Ambient warm glow */}
+      <div className="absolute inset-0 pointer-events-none" style={{ background: "radial-gradient(ellipse at 50% 35%, rgba(167,115,80,0.18) 0%, transparent 65%)" }} />
+
+      {/* Grain texture overlay */}
+      <div className="absolute inset-0 pointer-events-none opacity-[0.04]" style={{ backgroundImage: "url(\"data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E\")", backgroundSize: "200px 200px" }} />
+
+      {/* Centered logo */}
+      <div className="flex-1 flex flex-col items-center justify-center gap-5 px-8">
+        <motion.div
+          initial={{ opacity: 0, y: 12 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 1, ease: [0.25, 0.46, 0.45, 0.94] }}
+          className="flex flex-col items-center gap-4"
+        >
+          <ObrazLogo color="#FCFCFC" size={56} />
+          <div className="h-[0.5px] w-16 bg-[rgba(252,252,252,0.25)]" />
+          <p
+            className="text-center leading-relaxed"
+            style={{ fontFamily: "'Montserrat', sans-serif", fontSize: 12, fontWeight: 400, color: "rgba(252,252,252,0.55)", letterSpacing: "0.12em" }}
+          >
+            МЕСТО, ГДЕ МОДА ПЕРСОНАЛЬНА
+          </p>
+        </motion.div>
       </div>
 
-      <button 
-        onClick={onStart}
-        className="w-full h-[56px] rounded-[10px] bg-[#4E1D10] text-[#FCFCFC] text-[14px] font-semibold transition-all duration-300 hover:-translate-y-[2px] hover:-translate-x-[1px] hover:shadow-[0_12px_30px_rgba(78,29,16,0.15)] active:scale-[0.98]"
-        data-testid="button-begin"
+      {/* Bottom CTA */}
+      <motion.div
+        className="px-8 pb-12"
+        initial={{ opacity: 0, y: 16 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ duration: 0.8, delay: 0.5, ease: [0.25, 0.46, 0.45, 0.94] }}
       >
-        Begin Discovery
-      </button>
+        <button
+          onClick={onStart}
+          data-testid="button-begin"
+          className="w-full h-[56px] text-[#2B1A14] text-[13px] font-semibold tracking-[0.08em] transition-all duration-300 hover:-translate-y-[1px] hover:shadow-[0_12px_30px_rgba(0,0,0,0.3)] active:scale-[0.98]"
+          style={{
+            fontFamily: "'Montserrat', sans-serif",
+            background: "#F6F1EE",
+            borderRadius: 10,
+          }}
+        >
+          Begin Discovery
+        </button>
+        <p className="text-center mt-4 text-[11px] tracking-[0.1em]" style={{ color: "rgba(252,252,252,0.3)", fontFamily: "'Montserrat', sans-serif" }}>
+          6 questions · 3 minutes
+        </p>
+      </motion.div>
     </motion.div>
   );
 }
@@ -398,8 +446,8 @@ function LoadingScreen({ onComplete }: { onComplete: () => void }) {
 
   return (
     <motion.div className="flex-1 flex flex-col items-center justify-center px-8 text-center" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0, transition: { duration: 0.8 } }}>
-      <div className="text-[11px] font-semibold tracking-[0.2em] text-[#A79892] mb-4">OBRAZ</div>
-      <h2 className="text-[20px] font-semibold text-[#4E1D10] tracking-[0.04em] mb-6">Analyzing your fashion language</h2>
+      <ObrazLogo color="#A79892" size={22} />
+      <h2 className="text-[20px] font-semibold text-[#4E1D10] tracking-[0.04em] mb-6 mt-4">Analyzing your fashion language</h2>
       <div className="h-[1px] w-16 bg-[#E2DAD8] mb-8" />
       
       <div className="flex flex-col gap-4 text-left w-full max-w-[240px]">
@@ -477,7 +525,7 @@ function ResultScreen({ likedCount, likedStyles, onRestart }: { likedCount: numb
 
   return (
     <motion.div className="flex-1 flex flex-col pt-12 pb-8 px-6 bg-[#F6F1EE] overflow-y-auto custom-scroll" initial={{ opacity: 0 }} animate={{ opacity: 1, transition: { duration: 1 } }}>
-      <div className="text-[14px] font-semibold tracking-[0.2em] text-[#4E1D10] mb-8">OBRAZ</div>
+      <div className="mb-8"><ObrazLogo color="#4E1D10" size={26} /></div>
       
       <div className="mb-10">
         <h1 className="text-[28px] md:text-[32px] font-semibold text-[#4E1D10] tracking-[0.04em] leading-tight">
@@ -517,7 +565,7 @@ function ResultScreen({ likedCount, likedStyles, onRestart }: { likedCount: numb
 
       {/* Premium Features */}
       <motion.div initial={{ y: 20, opacity: 0 }} animate={{ y: 0, opacity: 1 }} transition={{ delay: 1.4 }} className="mb-12">
-        <div className="text-[11px] text-[#A79892] tracking-[0.15em] mb-4">FULL OBRAZ INTELLIGENCE</div>
+        <div className="text-[11px] text-[#A79892] tracking-[0.15em] mb-4 flex items-center gap-2">FULL <ObrazLogo color="#A79892" size={13} /> INTELLIGENCE</div>
         <div className="flex flex-col">
           {["AI Outfit Builder", "Capsule Planner", "Daily Styling", "Smart Shopping Radar"].map((feat, i) => (
             <div key={i} className="flex justify-between items-center py-4 border-b border-[#E2DAD8] blur-[3px]">
