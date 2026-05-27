@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Plink — Teen Savings Quiz"
+version = "1.0.0"
+id = "artifacts/plink"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 23930
+
+[services.development]
+run = "pnpm --filter @workspace/plink run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/plink", "run", "build" ]
+publicDir = "artifacts/plink/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "23930"
+BASE_PATH = "/"

@@ -1,0 +1,66 @@
+Overview
+Create a high-conversion, mobile-first acquisition quiz for a fintech app named "Plink," targeting teenagers and junior users. The goal is to transform cold social media traffic into app installs by making users feel their personal 30-day savings plan is already created and waiting for them inside the app.
+Visual Aesthetic: "Hip Dopamine Brutalism"
+Palette: Electric Lime (#DFFF02), Deep Violet (#2E004F), Electric Blue (#0047FF), Hot Magenta (#FF00FF), High-Contrast Black (#000000), and Pure White.
+Typography:
+Headings: Instrument Serif (Italicized) for a high-fashion/editorial look.
+UI/Display: Space Grotesk or Plus Jakarta Sans for a technical yet friendly feel.
+
+
+Styling: "Brutalist" elements (thick 4px-8px black shadows, solid 2px-4px borders, large 2xl-3xl rounded corners). Use vibrant gradients and organic blurred background shapes for depth.
+Inspiration: Mix the polished fintech look of Wise/Ziina with the bold energy of a modern social/creator platform.
+Phase 1: Welcome Screen (The Vision)
+Headline: "Teens can pay for their dreams too!" (Serif Italic).
+Sub-headline: "Answer 5 quick questions and get your 30-day savings plan in the app."
+Trust Points: Show 3 icons (Shield, Check, Chart) with text: "No spreadsheets," "No adult lectures," "Your real money."
+CTA: "Get Started" (Lime green button with a heavy black shadow).
+Phase 2: The 5-Step Quiz Logic
+Each step features a progress bar and high-energy encouragement pop-ups after answering.
+Goal Selection: "What do you want to save for?"
+Options: Gadget, Game/Subscription, Sneakers/Clothes, Event/Trip, or "My own goal" (with text input).
+Auto-Estimation Table: (e.g., Sneakers ≈ $177, Gadget ≈ $340, Game ≈ $62).
+
+
+Monthly Income: "How much money do you usually get in a month?"
+Options: Up to $40, 
+95, 
+205, $205+, or "Changes a lot."
+Midpoint Logic: (e.g., Up to $40 → $27; 
+205 → $150).
+
+
+Frequency: "How often does money usually appear?" (Weekly, Monthly, Randomly).
+Money Leak: "Where does money disappear most often?" (Snacks, Games, Going out, Online shopping).
+Saving Barrier: "What usually gets in the way?" (Impulse buying, Taking money back, Unknown limits, Distance).
+Phase 3: Loading Sequence
+A 2-3 second animated sequence "Building your vision..." showing checkmarks for:
+Estimating your goal price
+Checking money rhythm
+Finding money leaks
+Calculating safe daily spend
+Preparing 30-day plan
+Phase 4: The Result Screen (Conversion Focused)
+Header: "Your [30-day plan / first step] is ready." (Serif font).
+Section 1: Summary Card: A black brutalist card with magenta shadows showing:
+Goal: [User Goal Category]
+Price: [Estimated Price]
+You could save in 30 days: [Calculated Amount]
+
+
+Section 2: Money Actions (Grid of 2 white cards):
+"Spend up to [X] per day" (Label: to stay on track).
+"Set aside [Y] each time you get paid."
+
+
+Section 3: Leak Alert: An orange card highlighting the "Money Leak" selected in the quiz.
+Section 4: App Unlock (Curiosity): A list of 4 locked/blurred feature rows:
+Day-by-day plan, Goal tracker, Smart alerts, Savings challenge.
+
+
+Section 5: The Hook: A blue or magenta card: "Install now and unlock your first 7-day challenge. Use code START for a bonus."
+Main CTA: "Unlock Full Vision" (Electric Blue, pill-shaped, large arrow icon).
+Product Logic
+Realism Check: If Goal Price <= 60% of Monthly Income, call it a "30-day plan." If higher, call it your "First 30-day step."
+Calculations:
+Save Amount Monthly = Monthly Income * 0.4 (capped at Goal Price).
+Daily Safety = (Monthly Income - Save Amount Monthly) / 30.
