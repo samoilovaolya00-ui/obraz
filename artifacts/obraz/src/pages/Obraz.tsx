@@ -164,17 +164,29 @@ function WelcomeScreen({ onStart }: { onStart: () => void }) {
   return (
     <motion.div
       className="flex flex-col flex-1 relative overflow-hidden"
-      style={{ background: "radial-gradient(ellipse at 55% 28%, #7A4535 0%, #4E1D10 38%, #2B1A14 65%, #160A06 100%)" }}
       initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} transition={{ duration: 0.8 }}
     >
-      {/* Ambient warm glow */}
-      <div className="absolute inset-0 pointer-events-none" style={{ background: "radial-gradient(ellipse at 50% 35%, rgba(167,115,80,0.18) 0%, transparent 65%)" }} />
+      {/* Photo background — cropped to phone screen interior from brand mockup */}
+      <div
+        className="absolute inset-0"
+        style={{
+          backgroundImage: "url('/obraz/splash-brand.png')",
+          backgroundSize: "310%",
+          backgroundPosition: "91% 52%",
+          filter: "blur(6px) brightness(0.82) saturate(1.1)",
+          transform: "scale(1.04)",
+          transformOrigin: "center",
+        }}
+      />
 
-      {/* Grain texture overlay */}
-      <div className="absolute inset-0 pointer-events-none opacity-[0.04]" style={{ backgroundImage: "url(\"data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E\")", backgroundSize: "200px 200px" }} />
+      {/* Warm vignette overlay so edges fade gracefully */}
+      <div
+        className="absolute inset-0 pointer-events-none"
+        style={{ background: "radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 30%, rgba(40,20,10,0.55) 100%)" }}
+      />
 
       {/* Centered logo */}
-      <div className="flex-1 flex flex-col items-center justify-center gap-5 px-8">
+      <div className="relative flex-1 flex flex-col items-center justify-center gap-5 px-8">
         <motion.div
           initial={{ opacity: 0, y: 12 }}
           animate={{ opacity: 1, y: 0 }}
@@ -182,10 +194,10 @@ function WelcomeScreen({ onStart }: { onStart: () => void }) {
           className="flex flex-col items-center gap-4"
         >
           <ObrazLogo color="#FCFCFC" size={56} />
-          <div className="h-[0.5px] w-16 bg-[rgba(252,252,252,0.25)]" />
+          <div className="h-[0.5px] w-16 bg-[rgba(252,252,252,0.35)]" />
           <p
             className="text-center leading-relaxed"
-            style={{ fontFamily: "'Montserrat', sans-serif", fontSize: 12, fontWeight: 400, color: "rgba(252,252,252,0.55)", letterSpacing: "0.12em" }}
+            style={{ fontFamily: "'Montserrat', sans-serif", fontSize: 11, fontWeight: 400, color: "rgba(252,252,252,0.65)", letterSpacing: "0.14em" }}
           >
             МЕСТО, ГДЕ МОДА ПЕРСОНАЛЬНА
           </p>
@@ -194,7 +206,7 @@ function WelcomeScreen({ onStart }: { onStart: () => void }) {
 
       {/* Bottom CTA */}
       <motion.div
-        className="px-8 pb-12"
+        className="relative px-8 pb-12"
         initial={{ opacity: 0, y: 16 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.8, delay: 0.5, ease: [0.25, 0.46, 0.45, 0.94] }}
@@ -202,16 +214,17 @@ function WelcomeScreen({ onStart }: { onStart: () => void }) {
         <button
           onClick={onStart}
           data-testid="button-begin"
-          className="w-full h-[56px] text-[#2B1A14] text-[13px] font-semibold tracking-[0.08em] transition-all duration-300 hover:-translate-y-[1px] hover:shadow-[0_12px_30px_rgba(0,0,0,0.3)] active:scale-[0.98]"
+          className="w-full h-[56px] text-[#2B1A14] text-[13px] font-semibold tracking-[0.08em] transition-all duration-300 hover:-translate-y-[1px] hover:shadow-[0_16px_40px_rgba(0,0,0,0.35)] active:scale-[0.98]"
           style={{
             fontFamily: "'Montserrat', sans-serif",
-            background: "#F6F1EE",
+            background: "rgba(246,241,238,0.96)",
             borderRadius: 10,
+            backdropFilter: "blur(8px)",
           }}
         >
           Begin Discovery
         </button>
-        <p className="text-center mt-4 text-[11px] tracking-[0.1em]" style={{ color: "rgba(252,252,252,0.3)", fontFamily: "'Montserrat', sans-serif" }}>
+        <p className="text-center mt-4 text-[11px] tracking-[0.1em]" style={{ color: "rgba(252,252,252,0.4)", fontFamily: "'Montserrat', sans-serif" }}>
           6 questions · 3 minutes
         </p>
       </motion.div>
