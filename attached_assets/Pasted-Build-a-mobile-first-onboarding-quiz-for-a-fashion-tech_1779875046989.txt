@@ -1,0 +1,178 @@
+Build a mobile-first onboarding quiz for a fashion-tech web app called **Obraz**.
+
+App concept:
+An AI-powered personal stylist that understands the user’s taste and creates a curated wardrobe universe.
+
+Design direction:
+**Elegant kinetic editorial minimalism**
+
+The experience should feel:
+
+* sophisticated
+* fashion-forward
+* refined
+* immersive
+* unusual and memorable
+* premium luxury-tech
+
+Avoid:
+
+* thick brutalist borders
+* heavy drop shadows
+* aggressive fintech visuals
+* loud gamification
+
+Visual language:
+
+Soft layered depth with:
+
+* ultra-thin 1px–1.5px divider lines
+* translucent surfaces
+* subtle glass / silk texture overlays
+* floating cards
+* soft blur gradients
+* asymmetrical layouts
+* cinematic transitions
+
+Color palette:
+
+* Warm Taupe #A79892
+* Soft Sand #E2DAD8
+* Espresso #4E1D10
+* Ivory #FCFCFC
+* Deep Cocoa #2B1A14
+* Champagne Glow #F6F1EE
+
+Typography:
+
+Headlines:
+Montserrat SemiBold (16–20px)
+
+Body/UI:
+Montserrat Regular (12–14px)
+
+Use elegant spacing, high-end editorial composition, and refined microtypography.
+
+Animation style:
+
+Create rich premium motion design:
+
+* smooth liquid page transitions
+* layered parallax movement
+* soft fade-blur reveals
+* floating card entrance animations
+* subtle magnetic button hover
+* swipe inertia physics
+* progressive element reveal
+* animated ambient background movement
+* elegant loading morphs
+
+The interface should feel alive and luxurious.
+
+Create a 6-step onboarding flow:
+
+### Step 1 — Identity
+
+Who are we styling for?
+
+### Step 2 — Age range
+
+Select lifestyle stage.
+
+### Step 3 — Style boundaries
+
+Selectable elegant chips:
+
+* No heels
+* Covered arms
+* Covered legs
+* No deep necklines
+* Prefer oversized
+* Natural fabrics
+* Neutral colors only
+* Office-ready
+
+### Step 4 — Taste Discovery
+
+Interactive Tinder-style swipe deck with 12–16 fashion looks.
+
+Reaction options:
+
+* Love
+* Maybe
+* Skip
+* Save
+
+Use highly aesthetic editorial outfit imagery.
+
+### Step 5 — Budget Profile
+
+Selection through fashion brand clusters.
+
+### Step 6 — Wardrobe Goal
+
+Choose current intention:
+
+* Capsule wardrobe
+* Everyday refinement
+* Workwear
+* Events
+* Travel
+* Seasonal refresh
+
+Include:
+
+* animated progress indicator
+* elegant microinteractions
+* haptic-inspired motion feedback
+* cinematic loading sequence
+
+Loading state:
+
+"Analyzing your fashion language"
+
+Animated sequence:
+
+* Reading visual preferences
+* Mapping silhouette affinity
+* Detecting style patterns
+* Building your wardrobe profile
+* Preparing your Obraz edit
+
+Final result screen:
+
+Header:
+**Your Obraz is ready**
+
+Sections:
+
+1. Style Archetype
+   (example: Structured Softness)
+
+2. Compatibility Score
+
+3. Curated wardrobe preview
+
+4. Locked premium features (blurred):
+
+* AI Outfit Builder
+* Capsule Planner
+* Daily Styling
+* Smart Shopping Radar
+
+Primary CTA:
+
+**Enter Obraz**
+
+Design the result screen to feel emotionally rewarding and exclusive, like unlocking access to a private fashion intelligence system.
+
+Overall aesthetic reference:
+
+A fusion of:
+
+* luxury fashion editorial
+* modern AI product design
+* subtle runway elegance
+* futuristic boutique interface
+
+The onboarding should feel addictive, elegant, emotionally aspirational, and distinctly premium.

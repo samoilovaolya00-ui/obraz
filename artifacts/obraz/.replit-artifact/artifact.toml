@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/obraz/"
+title = "Obraz — AI Stylist Onboarding"
+version = "1.0.0"
+id = "artifacts/obraz"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/obraz/" ]
+localPort = 19326
+
+[services.development]
+run = "pnpm --filter @workspace/obraz run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/obraz", "run", "build" ]
+publicDir = "artifacts/obraz/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "19326"
+BASE_PATH = "/obraz/"
