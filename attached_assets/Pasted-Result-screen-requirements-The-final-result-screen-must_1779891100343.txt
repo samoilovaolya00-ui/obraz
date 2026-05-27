@@ -1,0 +1,148 @@
+Result screen requirements:
+
+The final result screen must feel emotionally impressive, cinematic, and highly visual.
+
+Avoid simple text blocks or generic dashboard layouts.
+
+The result should feel like:
+
+* unveiling a personal fashion identity
+* entering an exclusive styling universe
+* opening a luxury editorial profile
+
+Use layered visual storytelling and immersive presentation.
+
+Add significantly more visualization and motion.
+
+The result screen should include:
+
+1. Personalized Style Identity
+
+Large elegant headline in Russian:
+
+«Ваш Obraz готов»
+
+Under it:
+A generated style archetype title such as:
+
+* «Мягкая структура»
+* «Современная женственность»
+* «Тихая выразительность»
+* «Интеллектуальный минимализм»
+
+Display this as a cinematic editorial hero section.
+
+2. Visual Style DNA
+
+Create a horizontal animated moodboard with:
+
+* fabrics
+* silhouettes
+* colors
+* textures
+* outfit fragments
+* aesthetic references
+
+Use layered collage composition with subtle movement.
+
+3. Personalized Fashion Spectrum
+
+Visualize user preferences through elegant animated scales:
+
+Examples:
+
+* Минимализм ← → Акцентность
+* Классика ← → Трендовость
+* Структура ← → Расслабленность
+* Нейтральность ← → Выразительность
+
+These should animate smoothly after loading.
+
+4. Curated Outfit Preview
+
+Show several generated outfit cards personalized to the user.
+
+Cards should:
+
+* float slightly
+* animate independently
+* reveal gradually
+* feel editorial and premium
+
+Include subtle hover/tap movement.
+
+5. Style Compatibility Visualization
+
+Instead of plain percentages, create:
+
+* animated rings
+* flowing graphs
+* glowing indicators
+* soft morphing visual metrics
+
+Examples:
+
+* Совпадение со стилем
+* Совместимость гардероба
+* Актуальность под ваш ритм жизни
+
+6. Interactive Wardrobe Universe
+
+Show blurred locked sections with depth effects:
+
+* AI стилист
+* Конструктор образов
+* Капсульный гардероб
+* Fashion-радар
+* Персональные подборки
+
+These locked cards should softly move in background layers to create curiosity.
+
+7. Cinematic Reveal Animation
+
+Before showing results:
+Create a 3–5 second immersive animation sequence.
+
+Examples:
+
+* assembling wardrobe fragments
+* moving typography
+* floating silhouettes
+* blurred image reveals
+* animated editorial transitions
+* style profile generation effects
+
+Loading phrases in Russian:
+
+* «Анализируем ваш визуальный язык»
+* «Определяем стилевые паттерны»
+* «Собираем ваш fashion-портрет»
+* «Формируем персональный Obraz»
+
+8. Final CTA
+
+The CTA section must feel premium and emotionally powerful.
+
+Large elegant button:
+
+«Открыть мой Obraz»
+
+Button animation:
+
+* soft glow
+* magnetic hover effect
+* liquid movement
+* subtle depth response
+
+The entire result experience should feel closer to:
+
+* a luxury fashion campaign
+* a Vogue digital experience
+* an AI-powered editorial universe
+
+and NOT like:
+
+* a standard quiz result
+* an analytics dashboard
+* a fintech app
+* a typical onboarding summary
